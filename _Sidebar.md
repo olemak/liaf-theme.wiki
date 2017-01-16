@@ -1,7 +1,7 @@
 ## Hard refresh
-Ofte kan siden se "rar" ut, selv om man vet at det har blitt lastet opp ny styling (CSS), bilder eller script (javascript). Løsningen er å ta en "hard reload" på siden slik at de mellomragede filene blir lastet inn på nytt.
+Ta en "hard reload" for å oppdatere mellomlagrede filer (styling/CSS, bilder og javascript) slik at nylige endringer blir synlige.
 
-### Slik gjøres dette (i Chrome):
+### Slik gjøres dette (Chrome):
 1. Åpne nettsiden på vanlig måte i nettleseren
 2. Åpne Inspector - CONTROL + SHIFT + I
 3. Reloade siden med SHIFT + F5
